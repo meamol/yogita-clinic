@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yogita Clinic — Compassionate Care, Modern Medicine</title>
+<meta name="description" content="Yogita Clinic is a premium multi-speciality healthcare centre offering compassionate, modern medical care for the whole family — rated 4.8 out of 5 by our patients.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= PRELOADER ================= -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__mark">
+    <svg viewBox="0 0 100 100" width="64" height="64">
+      <circle class="preloader__ring" cx="50" cy="50" r="42" fill="none" stroke-width="2"/>
+    </svg>
+    <span>Yogita Clinic</span>
+  </div>
+</div>
+
+<!-- ================= HEADER / NAV ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container site-header__inner">
+    <a href="#home" class="brand">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="34" height="34"><path d="M20 3c9 4 15 8 15 17 0 10-8 17-15 17S5 30 5 20C5 11 11 7 20 3Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 14v12M14 20h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand__text">Yogita<em>Clinic</em></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Stories</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <a href="tel:+912212345678" class="header-phone" aria-label="Call the clinic">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 12l5 2v3c0 1.1-.9 2-2 2C10.6 19 5 13.4 5 6c0-1.1.9-2 2-2Z"/></svg>
+        <span>+91 22 1234 5678</span>
+      </a>
+      <a href="#appointment" class="btn btn--gold btn--sm">Book Appointment</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero__bg-shape" aria-hidden="true"></div>
+    <div class="container hero__grid">
+      <div class="hero__copy" data-reveal>
+        <p class="eyebrow">Multi-Speciality Healthcare · Mumbai</p>
+        <h1 class="hero__title">Care that <span>encircles</span> you, at every stage of life.</h1>
+        <p class="hero__desc">Yogita Clinic brings together experienced physicians, gentle nursing care and modern diagnostics under one roof — so every visit feels less like a hospital, and more like being looked after.</p>
+
+        <div class="hero__cta-row">
+          <a href="#appointment" class="btn btn--gold">Book an Appointment</a>
+          <a href="#about" class="btn btn--ghost">Explore the Clinic</a>
+        </div>
+
+        <div class="hero__trust">
+          <div class="rating-badge">
+            <span class="rating-badge__stars" aria-hidden="true">★★★★★</span>
+            <strong>4.8 / 5</strong>
+            <span>from 1,200+ patients</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <ul class="hero__badges">
+            <li>18+ Years of Care</li>
+            <li>22 Specialities</li>
+            <li>Same-day Appointments</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hero__visual" data-reveal>
+        <div class="hero__arc" aria-hidden="true"></div>
+        <img class="hero__image" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1000&q=80" alt="Warm, professional doctor at Yogita Clinic consulting with a patient" loading="lazy">
+        <div class="floating-card floating-card--stat">
+          <span class="floating-card__icon">✓</span>
+          <div>
+            <strong>96%</strong>
+            <p>Patients return &amp; refer family</p>
+          </div>
+        </div>
+        <div class="floating-card floating-card--doctor">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=160&q=80" alt="Dr. Yogita Shah, Founder &amp; Chief Physician" loading="lazy">
+          <div>
+            <strong>Dr. Yogita Shah</strong>
+            <p>Founder &amp; Chief Physician</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-cue" aria-hidden="true"><span></span>Scroll</div>
+  </section>
+
+  <!-- ================= LOGOS / STRIP ================= -->
+  <section class="accreditation" aria-label="Accreditations">
+    <div class="container accreditation__row">
+      <p>NABH Accredited</p>
+      <p>ISO 9001:2015 Certified</p>
+      <p>Cashless Insurance Partner</p>
+      <p>24×7 Emergency Support</p>
+      <p>Digital Health Records</p>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about" aria-label="About Yogita Clinic">
+    <div class="container about__grid">
+      <div class="about__gallery" data-reveal>
+        <div class="about__arc" aria-hidden="true"></div>
+        <img class="about__img about__img--main" src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80" alt="Modern reception area inside Yogita Clinic" loading="lazy">
+        <img class="about__img about__img--small" src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=600&q=80" alt="Bright, comfortable waiting lounge at Yogita Clinic" loading="lazy">
+      </div>
+
+      <div class="about__copy" data-reveal>
+        <p class="eyebrow">Our Story</p>
+        <h2 class="section-title">Eighteen years of building trust, one consultation at a time.</h2>
+        <p class="about__text">Founded in 2007 by Dr. Yogita Shah, our clinic began as a small family practice in Mulund. Today, it has grown into a full multi-speciality centre — but the promise hasn't changed: unhurried consultations, honest advice, and treatment plans built around your life, not just your reports.</p>
+        <p class="about__text">Every space, from our diagnostics lab to our children's play corner, is designed to make healthcare feel calmer and more human.</p>
+
+        <div class="stat-row">
+          <div class="stat-row__item">
+            <span class="stat-row__num" data-counter data-target="18">0</span><span class="stat-row__suffix">+</span>
+            <p>Years of Service</p>
+          </div>
+          <div class="stat-row__item">
+            <span class="stat-row__num" data-counter data-target="42000">0</span><span class="stat-row__suffix">+</span>
+            <p>Patients Treated</p>
+          </div>
+          <div class="stat-row__item">
+            <span class="stat-row__num" data-counter data-target="22">0</span>
+            <p>Specialities</p>
+          </div>
+          <div class="stat-row__item">
+            <span class="stat-row__num" data-counter data-target="98">0</span><span class="stat-row__suffix">%</span>
+            <p>Patient Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY CHOOSE US ================= -->
+  <section class="why" aria-label="Why choose Yogita Clinic">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Why Families Choose Us</p>
+        <h2 class="section-title">Healthcare that treats the person, not just the symptom.</h2>
+      </div>
+
+      <div class="why__grid">
+        <article class="why-card" data-reveal>
+          <span class="why-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 6c8 0 13 6 13 13s-5 15-13 15S7 26 7 19 12 6 20 6Z"/><path d="M13 20l4 4 10-10"/></svg>
+          </span>
+          <h3>Experienced Specialists</h3>
+          <p>Senior doctors across 22 specialities, many trained abroad, all reachable without long waits.</p>
+        </article>
+
+        <article class="why-card" data-reveal>
+          <span class="why-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 20h6l3-9 5 18 3-9h11"/></svg>
+          </span>
+          <h3>Modern Diagnostics</h3>
+          <p>In-house lab and imaging with same-day reports, so treatment can begin without delay.</p>
+        </article>
+
+        <article class="why-card" data-reveal>
+          <span class="why-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="20" cy="20" r="14"/><path d="M20 12v8l6 4"/></svg>
+          </span>
+          <h3>24×7 Emergency Care</h3>
+          <p>A dedicated emergency team and ambulance desk, staffed and ready around the clock.</p>
+        </article>
+
+        <article class="why-card" data-reveal>
+          <span class="why-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 33s-12-7.2-12-16A7 7 0 0 1 20 12a7 7 0 0 1 12 5c0 8.8-12 16-12 16Z"/></svg>
+          </span>
+          <h3>Gentle, Unhurried Care</h3>
+          <p>Longer consultation slots as standard, because good care can't be rushed.</p>
+        </article>
+
+        <article class="why-card" data-reveal>
+          <span class="why-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="7" width="24" height="26" rx="3"/><path d="M14 16h12M14 22h12M14 28h7"/></svg>
+          </span>
+          <h3>Transparent Costing</h3>
+          <p>Upfront estimates and itemised bills — no surprises at the end of a visit.</p>
+        </article>
+
+        <article class="why-card" data-reveal>
+          <span class="why-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 30V16l12-9 12 9v14"/><path d="M16 30v-8h8v8"/></svg>
+          </span>
+          <h3>Family-First Facility</h3>
+          <p>A dedicated paediatric corner, women's wing, and senior-friendly ramps throughout.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES / FACILITIES ================= -->
+  <section class="facilities" id="services" aria-label="Our Facilities and Services">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Facilities &amp; Services</p>
+        <h2 class="section-title">Every department, designed around comfort.</h2>
+      </div>
+
+      <div class="facilities__grid">
+        <article class="facility-card facility-card--large" data-reveal>
+          <img src="https://images.unsplash.com/photo-1516841273335-e39b37888115?auto=format&fit=crop&w=1000&q=80" alt="State-of-the-art medical laboratory at Yogita Clinic" loading="lazy">
+          <div class="facility-card__overlay">
+            <h3>Diagnostic Laboratory</h3>
+            <p>Fully automated testing with results within hours, not days.</p>
+          </div>
+        </article>
+
+        <article class="facility-card" data-reveal>
+          <img src="https://images.unsplash.com/photo-1666887360742-536c9fb1d1a3?auto=format&fit=crop&w=700&q=80" alt="Women's healthcare consultation room" loading="lazy">
+          <div class="facility-card__overlay">
+            <h3>Women's Health Wing</h3>
+            <p>Private, dignified care from consultation to maternity support.</p>
+          </div>
+        </article>
+
+        <article class="facility-card" data-reveal>
+          <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=700&q=80" alt="Paediatric consultation room for children" loading="lazy">
+          <div class="facility-card__overlay">
+            <h3>Paediatric Care</h3>
+            <p>A gentler space for younger patients, with playful decor and patient staff.</p>
+          </div>
+        </article>
+
+        <article class="facility-card" data-reveal>
+          <img src="https://images.unsplash.com/photo-1587351021355-a479a299d2f9?auto=format&fit=crop&w=700&q=80" alt="Emergency and critical care unit" loading="lazy">
+          <div class="facility-card__overlay">
+            <h3>Emergency &amp; Critical Care</h3>
+            <p>Rapid-response team available 24×7 with on-call specialists.</p>
+          </div>
+        </article>
+
+        <article class="facility-card facility-card--large" data-reveal>
+          <img src="https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?auto=format&fit=crop&w=1000&q=80" alt="Comfortable modern waiting lounge" loading="lazy">
+          <div class="facility-card__overlay">
+            <h3>Comfort-First Waiting Lounge</h3>
+            <p>Natural light, quiet seating and refreshments while you wait.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA BANNER 1 ================= -->
+  <section class="cta-banner" aria-label="Preventive health checkups">
+    <div class="cta-banner__bg" style="background-image:url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80')" aria-hidden="true"></div>
+    <div class="cta-banner__scrim" aria-hidden="true"></div>
+    <div class="container cta-banner__content" data-reveal>
+      <p class="eyebrow eyebrow--light">Preventive Healthcare</p>
+      <h2>Catch it early. Live easier.</h2>
+      <p>Our comprehensive health check-up packages are designed to spot risks before they become problems — for individuals and families.</p>
+      <a href="#appointment" class="btn btn--gold">Book a Health Check-up</a>
+    </div>
+  </section>
+
+  <!-- ================= DOCTORS ================= -->
+  <section class="doctors" id="doctors" aria-label="Meet our doctors">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Our Specialists</p>
+        <h2 class="section-title">Meet the team behind your care.</h2>
+      </div>
+
+      <div class="doctors__grid">
+        <article class="doctor-card" data-reveal>
+          <div class="doctor-card__frame">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=500&q=80" alt="Dr. Yogita Shah, Founder and Chief Physician" loading="lazy">
+          </div>
+          <h3>Dr. Yogita Shah</h3>
+          <p class="doctor-card__role">Founder &amp; Chief Physician</p>
+          <p class="doctor-card__meta">MBBS, MD — Internal Medicine · 18 yrs exp.</p>
+        </article>
+
+        <article class="doctor-card" data-reveal>
+          <div class="doctor-card__frame">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=500&q=80" alt="Dr. Arjun Mehta, Senior Cardiologist" loading="lazy">
+          </div>
+          <h3>Dr. Arjun Mehta</h3>
+          <p class="doctor-card__role">Senior Cardiologist</p>
+          <p class="doctor-card__meta">MBBS, DM — Cardiology · 15 yrs exp.</p>
+        </article>
+
+        <article class="doctor-card" data-reveal>
+          <div class="doctor-card__frame">
+            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=500&q=80" alt="Dr. Neha Kapoor, Paediatrician" loading="lazy">
+          </div>
+          <h3>Dr. Neha Kapoor</h3>
+          <p class="doctor-card__role">Consultant Paediatrician</p>
+          <p class="doctor-card__meta">MBBS, MD — Paediatrics · 11 yrs exp.</p>
+        </article>
+
+        <article class="doctor-card" data-reveal>
+          <div class="doctor-card__frame">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=500&q=80" alt="Dr. Sanjay Rao, Orthopaedic Surgeon" loading="lazy">
+          </div>
+          <h3>Dr. Sanjay Rao</h3>
+          <p class="doctor-card__role">Orthopaedic Surgeon</p>
+          <p class="doctor-card__meta">MBBS, MS — Orthopaedics · 20 yrs exp.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section class="gallery" id="gallery" aria-label="Clinic gallery">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Inside Yogita Clinic</p>
+        <h2 class="section-title">A closer look at our spaces &amp; people.</h2>
+      </div>
+
+      <div class="gallery__grid" id="galleryGrid">
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1400&q=80" data-caption="Reception &amp; front desk">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=600&q=80" alt="Reception and front desk area" loading="lazy">
+        </button>
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1400&q=80" data-caption="Patient waiting lounge">
+          <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=600&q=80" alt="Patient waiting lounge" loading="lazy">
+        </button>
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1587351021355-a479a299d2f9?auto=format&fit=crop&w=1400&q=80" data-caption="Consultation in progress">
+          <img src="https://images.unsplash.com/photo-1587351021355-a479a299d2f9?auto=format&fit=crop&w=600&q=80" alt="Doctor consultation in progress" loading="lazy">
+        </button>
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1516841273335-e39b37888115?auto=format&fit=crop&w=1400&q=80" data-caption="Diagnostic laboratory">
+          <img src="https://images.unsplash.com/photo-1516841273335-e39b37888115?auto=format&fit=crop&w=600&q=80" alt="Diagnostic laboratory equipment" loading="lazy">
+        </button>
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1400&q=80" data-caption="Paediatric consultation">
+          <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=600&q=80" alt="Child consultation with paediatrician" loading="lazy">
+        </button>
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1666887360742-536c9fb1d1a3?auto=format&fit=crop&w=1400&q=80" data-caption="Women's health wing">
+          <img src="https://images.unsplash.com/photo-1666887360742-536c9fb1d1a3?auto=format&fit=crop&w=600&q=80" alt="Women's healthcare consultation room" loading="lazy">
+        </button>
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?auto=format&fit=crop&w=1400&q=80" data-caption="Modern waiting area">
+          <img src="https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?auto=format&fit=crop&w=600&q=80" alt="Modern clinic waiting area" loading="lazy">
+        </button>
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1580281657702-257584239a55?auto=format&fit=crop&w=1400&q=80" data-caption="Senior citizen consultation">
+          <img src="https://images.unsplash.com/photo-1580281657702-257584239a55?auto=format&fit=crop&w=600&q=80" alt="Senior citizen consultation with doctor" loading="lazy">
+        </button>
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1400&q=80" data-caption="Laboratory sample analysis">
+          <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=600&q=80" alt="Laboratory sample analysis" loading="lazy">
+        </button>
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1400&q=80" data-caption="Our medical team">
+          <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80" alt="Portrait of a member of our medical team" loading="lazy">
+        </button>
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=1400&q=80" data-caption="Nursing staff on rounds">
+          <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80" alt="Nursing staff during rounds" loading="lazy">
+        </button>
+        <button class="gallery__item" data-reveal data-full="https://images.unsplash.com/photo-1470116945706-e6bf5d5a53ca?auto=format&fit=crop&w=1400&q=80" data-caption="Medical equipment ready for use">
+          <img src="https://images.unsplash.com/photo-1470116945706-e6bf5d5a53ca?auto=format&fit=crop&w=600&q=80" alt="Modern medical equipment" loading="lazy">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="testimonials" id="testimonials" aria-label="Patient stories">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Patient Stories</p>
+        <h2 class="section-title">Trusted by 1,200+ families across Mumbai.</h2>
+        <div class="overall-rating">
+          <span class="overall-rating__stars" aria-hidden="true">★★★★★</span>
+          <strong>4.8 out of 5</strong>
+          <span>based on verified patient reviews</span>
+        </div>
+      </div>
+
+      <div class="testimonial-slider" data-reveal>
+        <div class="testimonial-slider__track" id="testimonialTrack">
+
+          <article class="testimonial-card">
+            <span class="testimonial-card__stars" aria-hidden="true">★★★★★</span>
+            <p class="testimonial-card__quote">Dr. Shah took the time to actually listen before prescribing anything. First clinic where I didn't feel rushed out the door.</p>
+            <div class="testimonial-card__person">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=80" alt="Portrait of Meera Iyer" loading="lazy">
+              <div>
+                <strong>Meera Iyer</strong>
+                <span>Patient since 2019</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <span class="testimonial-card__stars" aria-hidden="true">★★★★★</span>
+            <p class="testimonial-card__quote">The paediatric team is wonderful with my daughter. She actually looks forward to her check-ups now, which says a lot.</p>
+            <div class="testimonial-card__person">
+              <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?auto=format&fit=crop&w=160&q=80" alt="Portrait of Rohan Deshmukh" loading="lazy">
+              <div>
+                <strong>Rohan Deshmukh</strong>
+                <span>Parent, patient since 2021</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <span class="testimonial-card__stars" aria-hidden="true">★★★★★</span>
+            <p class="testimonial-card__quote">My father's cardiac follow-ups have been seamless. Reports are ready fast, and Dr. Mehta explains everything clearly.</p>
+            <div class="testimonial-card__person">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=160&q=80" alt="Portrait of Sunita Bhatt" loading="lazy">
+              <div>
+                <strong>Sunita Bhatt</strong>
+                <span>Patient since 2015</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <span class="testimonial-card__stars" aria-hidden="true">★★★★★</span>
+            <p class="testimonial-card__quote">Transparent billing, genuinely caring staff, and an emergency team that responded within minutes. Grateful doesn't cover it.</p>
+            <div class="testimonial-card__person">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt="Portrait of Kabir Malhotra" loading="lazy">
+              <div>
+                <strong>Kabir Malhotra</strong>
+                <span>Patient since 2022</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <span class="testimonial-card__stars" aria-hidden="true">★★★★★</span>
+            <p class="testimonial-card__quote">The women's health wing made a difficult year easier — private, respectful, and never once did I feel like a number.</p>
+            <div class="testimonial-card__person">
+              <img src="https://images.unsplash.com/photo-1521146764736-56c929d59c83?auto=format&fit=crop&w=160&q=80" alt="Portrait of Ananya Rao" loading="lazy">
+              <div>
+                <strong>Ananya Rao</strong>
+                <span>Patient since 2020</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="testimonial-slider__controls">
+          <button class="slider-btn" id="testimonialPrev" aria-label="Previous testimonial">‹</button>
+          <div class="testimonial-slider__dots" id="testimonialDots"></div>
+          <button class="slider-btn" id="testimonialNext" aria-label="Next testimonial">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HEALTH TIPS ================= -->
+  <section class="health-tips" aria-label="Health tips">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">From Our Doctors</p>
+        <h2 class="section-title">Everyday habits, better health.</h2>
+      </div>
+
+      <div class="health-tips__grid">
+        <article class="tip-card" data-reveal>
+          <div class="tip-card__img">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=80" alt="Fresh vegetables and healthy diet" loading="lazy">
+          </div>
+          <span class="tip-card__tag">Nutrition</span>
+          <h3>Five small changes for a healthier diet</h3>
+          <p>Simple, sustainable swaps our nutritionists recommend for every age group.</p>
+          <a href="#" class="tip-card__link">Read more →</a>
+        </article>
+
+        <article class="tip-card" data-reveal>
+          <div class="tip-card__img">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=80" alt="Senior citizen exercising for heart health" loading="lazy">
+          </div>
+          <span class="tip-card__tag">Heart Health</span>
+          <h3>Protecting your heart after 50</h3>
+          <p>What our cardiology team wants every patient over 50 to know.</p>
+          <a href="#" class="tip-card__link">Read more →</a>
+        </article>
+
+        <article class="tip-card" data-reveal>
+          <div class="tip-card__img">
+            <img src="https://images.unsplash.com/photo-1591672299739-08ef2c811e6a?auto=format&fit=crop&w=700&q=80" alt="Child health and immunisation" loading="lazy">
+          </div>
+          <span class="tip-card__tag">Child Health</span>
+          <h3>A simple immunisation checklist for parents</h3>
+          <p>Keeping track of vaccines shouldn't be stressful — here's our guide.</p>
+          <a href="#" class="tip-card__link">Read more →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA BANNER 2 / APPOINTMENT ================= -->
+  <section class="appointment" id="appointment" aria-label="Book an appointment">
+    <div class="container appointment__grid">
+      <div class="appointment__info" data-reveal>
+        <p class="eyebrow">Book a Visit</p>
+        <h2 class="section-title">Let's find you the right doctor, today.</h2>
+        <p class="about__text">Share a few details and our care coordinator will confirm your slot within the hour — or call us directly for same-day appointments.</p>
+
+        <ul class="appointment__contact-list">
+          <li>
+            <span aria-hidden="true">📍</span>
+            <div><strong>Visit Us</strong><p>204, Sarvoday Heights, Mulund West, Mumbai – 400080</p></div>
+          </li>
+          <li>
+            <span aria-hidden="true">📞</span>
+            <div><strong>Call Us</strong><p>+91 22 1234 5678 · 24×7 Emergency</p></div>
+          </li>
+          <li>
+            <span aria-hidden="true">🕐</span>
+            <div><strong>Clinic Hours</strong><p>Mon–Sat, 9:00 AM – 9:00 PM</p></div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="appointment__form" id="appointmentForm" data-reveal novalidate>
+        <h3>Request an Appointment</h3>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Your name" required>
+            <span class="form-error" data-error-for="fullName"></span>
+          </div>
+          <div class="form-field">
+            <label for="phone">Mobile Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="98765 43210" required>
+            <span class="form-error" data-error-for="phone"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="department">Department</label>
+            <select id="department" name="department" required>
+              <option value="" disabled selected>Select a department</option>
+              <option>General Medicine</option>
+              <option>Cardiology</option>
+              <option>Paediatrics</option>
+              <option>Orthopaedics</option>
+              <option>Women's Health</option>
+              <option>Emergency Care</option>
+            </select>
+            <span class="form-error" data-error-for="department"></span>
+          </div>
+          <div class="form-field">
+            <label for="preferredDate">Preferred Date</label>
+            <input type="date" id="preferredDate" name="preferredDate" required>
+            <span class="form-error" data-error-for="preferredDate"></span>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message (optional)</label>
+          <textarea id="message" name="message" rows="3" placeholder="Tell us briefly what this visit is about"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--gold btn--full">Confirm Request</button>
+        <p class="form-success" id="formSuccess" role="status" aria-live="polite">Thank you — our team will call to confirm your slot shortly.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer" id="contact">
+  <div class="container site-footer__grid">
+    <div class="footer-brand">
+      <a href="#home" class="brand brand--footer">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="30" height="30"><path d="M20 3c9 4 15 8 15 17 0 10-8 17-15 17S5 30 5 20C5 11 11 7 20 3Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 14v12M14 20h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand__text">Yogita<em>Clinic</em></span>
+      </a>
+      <p>Compassionate, modern healthcare for the whole family — trusted across Mumbai since 2007.</p>
+      <div class="rating-badge rating-badge--footer">
+        <span class="rating-badge__stars" aria-hidden="true">★★★★★</span>
+        <strong>4.8 / 5</strong>
+      </div>
+    </div>
+
+    <nav class="footer-col" aria-label="Quick links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Our Doctors</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Patient Stories</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer-col" aria-label="Departments">
+      <h4>Departments</h4>
+      <ul>
+        <li><a href="#services">General Medicine</a></li>
+        <li><a href="#services">Cardiology</a></li>
+        <li><a href="#services">Paediatrics</a></li>
+        <li><a href="#services">Women's Health</a></li>
+        <li><a href="#services">Emergency Care</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-col">
+      <h4>Get in Touch</h4>
+      <ul class="footer-contact">
+        <li>204, Sarvoday Heights, Mulund West, Mumbai – 400080</li>
+        <li><a href="tel:+912212345678">+91 22 1234 5678</a></li>
+        <li><a href="mailto:care@yogitaclinic.in">care@yogitaclinic.in</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container site-footer__bottom">
+    <p>© 2026 Yogita Clinic. All rights reserved.</p>
+    <p>Designed for compassionate, modern healthcare.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Close gallery viewer">✕</button>
+  <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+  <img class="lightbox__img" id="lightboxImg" src="" alt="">
+  <p class="lightbox__caption" id="lightboxCaption"></p>
+  <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image">›</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
